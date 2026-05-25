@@ -1,6 +1,5 @@
-# Skin-disease-using-computer-vision
 
-# 🔬 Multi-Tenant Federated Learning Pipeline for Skin Disease Classification
+# Multi-Tenant Federated Learning Pipeline for Skin Disease with Computer Vision
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)](https://pytorch.org/)
@@ -11,7 +10,7 @@ An end-to-end, privacy-preserving machine learning workspace designed to classif
 
 ---
 
-## 📌 Features & Architectural Highlights
+##  Features & Architectural Highlights
 
 In clinical AI deployment, data privacy regulations (e.g., HIPAA, GDPR) prevent pooling medical scans into a centralized server. This project resolves that bottleneck through a simulated federated framework and joint validation architecture.
 
@@ -22,7 +21,7 @@ In clinical AI deployment, data privacy regulations (e.g., HIPAA, GDPR) prevent 
 
 ---
 
-## 📊 Dataset Architecture & Non-IID Layout
+## Dataset Architecture & Non-IID Layout
 
 The directory structure mimics a real-world medical data environment. Images are distributed unevenly across separate client directories, creating a challenging **Non-IID (Non-Independent and Identically Distributed)** data space. An independent `global_test` folder provides an unseen benchmark to test the aggregated model's accuracy.
 
