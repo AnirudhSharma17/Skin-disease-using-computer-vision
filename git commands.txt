@@ -1,0 +1,47 @@
+# 🔧 Setup
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+git init
+git clone <url>
+
+# 📂 Basic Workflow
+git status
+git add <file>
+git add .
+git commit -m "message"
+git log --oneline --graph --decorate
+git diff
+git diff --staged
+
+# 🌿 Branching
+git branch
+git branch <name>
+git checkout <name>
+git checkout -b <name>
+git merge <branch>
+git branch -d <name>
+
+# 🔄 Remote
+git remote -v
+git remote add origin <url>
+git push origin <branch>
+git pull origin <branch>
+git fetch
+
+# 🛠️ Undo & Fix
+git reset <file>
+git reset --hard <commit>
+git revert <commit>
+git checkout -- <file>
+
+# 📦 Stash & Tags
+git stash
+git stash pop
+git tag <name>
+git push origin <tag>
+
+# 🚀 Advanced
+git rebase <branch>
+git cherry-pick <commit>
+git blame <file>
+git reflog
